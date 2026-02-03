@@ -1,0 +1,410 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1436
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.67,0:00:03.59,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:15.27,0:00:16.61,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:21.73,0:00:23.11,Default,,0,0,0,,vroom
+Dialogue: 0,0:00:23.15,0:00:26.20,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:00:52.93,0:00:55.85,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:00:55.89,0:00:57.98,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:01:01.56,0:01:03.85,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:11.53,0:01:14.62,Default,,0,0,0,,[horn honking]
+Dialogue: 0,0:01:17.20,0:01:18.95,Default,,0,0,0,,(man on radio)
+Dialogue: 0,0:01:19.00,0:01:22.42,Default,,0,0,0,,'He's armed and considered
+Dialogue: 0,0:01:22.46,0:01:25.05,Default,,0,0,0,,(Charlie)
+Dialogue: 0,0:01:25.08,0:01:27.38,Default,,0,0,0,,and for that they pre-empt
+Dialogue: 0,0:01:27.42,0:01:29.67,Default,,0,0,0,,Perfect ending to an awful day.
+Dialogue: 0,0:01:29.72,0:01:31.47,Default,,0,0,0,,Boss turns me down for a raise.
+Dialogue: 0,0:01:31.51,0:01:33.14,Default,,0,0,0,,My kid needs braces.
+Dialogue: 0,0:01:33.18,0:01:35.47,Default,,0,0,0,,And Bonnie's making
+Dialogue: 0,0:01:36.60,0:01:38.31,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:01:38.35,0:01:40.39,Default,,0,0,0,,did I become
+Dialogue: 0,0:01:40.43,0:01:43.52,Default,,0,0,0,,[siren blaring]
+Dialogue: 0,0:01:44.27,0:01:45.56,Default,,0,0,0,,Uh-huh?
+Dialogue: 0,0:01:46.77,0:01:48.69,Default,,0,0,0,,What's their hurry?
+Dialogue: 0,0:01:56.28,0:01:57.41,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:02:00.04,0:02:03.09,Default,,0,0,0,,Sheesh! Go on,
+Dialogue: 0,0:02:03.12,0:02:04.58,Default,,0,0,0,,No reason anyone
+Dialogue: 0,0:02:04.63,0:02:06.80,Default,,0,0,0,,and make way
+Dialogue: 0,0:02:09.55,0:02:11.68,Default,,0,0,0,,Hey!
+Dialogue: 0,0:02:11.72,0:02:14.26,Default,,0,0,0,,Oh, that's it.
+Dialogue: 0,0:02:14.30,0:02:16.39,Default,,0,0,0,,Just treat me
+Dialogue: 0,0:02:16.43,0:02:19.56,Default,,0,0,0,,Sorry, comrade.
+Dialogue: 0,0:02:19.60,0:02:21.23,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:02:26.52,0:02:28.06,Default,,0,0,0,,[clanging]
+Dialogue: 0,0:02:30.36,0:02:33.41,Default,,0,0,0,,Hey, buddy.
+Dialogue: 0,0:02:33.45,0:02:35.66,Default,,0,0,0,,You think
+Dialogue: 0,0:02:35.70,0:02:38.08,Default,,0,0,0,,Why, for two cents, I'd...
+Dialogue: 0,0:02:38.12,0:02:39.70,Default,,0,0,0,,Huh. Ooh!
+Dialogue: 0,0:02:39.74,0:02:42.16,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:02:42.20,0:02:43.79,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:02:46.83,0:02:48.46,Default,,0,0,0,,[whimpers]
+Dialogue: 0,0:02:51.38,0:02:54.55,Default,,0,0,0,,That was the Joker.
+Dialogue: 0,0:03:05.27,0:03:07.19,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:03:08.27,0:03:10.36,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:03:10.40,0:03:11.69,Default,,0,0,0,,Oh.
+Dialogue: 0,0:03:12.86,0:03:14.15,Default,,0,0,0,,Oh...
+Dialogue: 0,0:03:15.45,0:03:17.16,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:03:17.20,0:03:18.37,Default,,0,0,0,,Whoa-a-a!
+Dialogue: 0,0:03:18.41,0:03:19.45,Default,,0,0,0,,thud
+Dialogue: 0,0:03:19.49,0:03:21.58,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:03:23.08,0:03:25.33,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:03:30.54,0:03:32.58,Default,,0,0,0,,Where'd all the cops go?
+Dialogue: 0,0:03:35.72,0:03:36.89,Default,,0,0,0,,Phew!
+Dialogue: 0,0:03:36.93,0:03:38.02,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:03:38.05,0:03:39.80,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:03:41.51,0:03:44.26,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:03:44.31,0:03:46.81,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:03:46.85,0:03:48.48,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:03:48.52,0:03:49.56,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:03:49.60,0:03:51.48,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:03:51.52,0:03:53.56,Default,,0,0,0,,Go, go, go!
+Dialogue: 0,0:03:53.61,0:03:55.78,Default,,0,0,0,,Come on. Come on!
+Dialogue: 0,0:03:55.82,0:03:56.99,Default,,0,0,0,,[engine sputtering]
+Dialogue: 0,0:03:57.03,0:04:00.08,Default,,0,0,0,,[hissing]
+Dialogue: 0,0:04:03.24,0:04:06.33,Default,,0,0,0,,[breathing heavily]
+Dialogue: 0,0:04:11.13,0:04:14.18,Default,,0,0,0,,[panting]
+Dialogue: 0,0:04:16.84,0:04:18.05,Default,,0,0,0,,[Charlie gasps]
+Dialogue: 0,0:04:18.09,0:04:20.18,Default,,0,0,0,,- There's your two cents.
+Dialogue: 0,0:04:20.22,0:04:22.97,Default,,0,0,0,,Now, what are you
+Dialogue: 0,0:04:23.01,0:04:25.35,Default,,0,0,0,,L-listen, I'm-I'm sorry, really.
+Dialogue: 0,0:04:25.39,0:04:26.81,Default,,0,0,0,,I-I had a bad day.
+Dialogue: 0,0:04:26.85,0:04:28.35,Default,,0,0,0,,Boss turned down my raise and--
+Dialogue: 0,0:04:28.39,0:04:30.89,Default,,0,0,0,,Now, look, my rude friend.
+Dialogue: 0,0:04:30.94,0:04:34.44,Default,,0,0,0,,We can't have people cursing
+Dialogue: 0,0:04:34.48,0:04:37.53,Default,,0,0,0,,It's simply not polite.
+Dialogue: 0,0:04:38.11,0:04:39.69,Default,,0,0,0,,Ahh! Ahh!
+Dialogue: 0,0:04:41.12,0:04:44.50,Default,,0,0,0,,I'm just going to have
+Dialogue: 0,0:04:46.45,0:04:49.12,Default,,0,0,0,,[gasp]
+Dialogue: 0,0:04:49.16,0:04:51.37,Default,,0,0,0,,A wife, a little boy. Please.
+Dialogue: 0,0:04:51.42,0:04:53.92,Default,,0,0,0,,I'll do anything
+Dialogue: 0,0:04:55.05,0:04:57.76,Default,,0,0,0,,Anything, says you?
+Dialogue: 0,0:04:59.01,0:05:00.55,Default,,0,0,0,,Uh-huh.
+Dialogue: 0,0:05:00.59,0:05:02.30,Default,,0,0,0,,Okey-dokey.
+Dialogue: 0,0:05:02.34,0:05:03.80,Default,,0,0,0,,[groans]
+Dialogue: 0,0:05:06.64,0:05:07.77,Default,,0,0,0,,Wallet.
+Dialogue: 0,0:05:11.02,0:05:12.27,Default,,0,0,0,,Oh, sure.
+Dialogue: 0,0:05:12.31,0:05:14.19,Default,,0,0,0,,Uh... I-I don't have much cash.
+Dialogue: 0,0:05:14.23,0:05:17.19,Default,,0,0,0,,No, {\i1} please. {\i0}
+Dialogue: 0,0:05:19.95,0:05:22.70,Default,,0,0,0,,"Charles Michael Collins. "
+Dialogue: 0,0:05:22.74,0:05:24.28,Default,,0,0,0,,That's you. Tsk, tsk, tsk.
+Dialogue: 0,0:05:24.32,0:05:26.78,Default,,0,0,0,,Lousy picture though. Lousy.
+Dialogue: 0,0:05:26.83,0:05:29.67,Default,,0,0,0,,Address, height, weight,
+Dialogue: 0,0:05:29.70,0:05:33.54,Default,,0,0,0,,Righty-o, Chuckers.
+Dialogue: 0,0:05:33.58,0:05:36.25,Default,,0,0,0,,I'll let you off
+Dialogue: 0,0:05:36.30,0:05:39.14,Default,,0,0,0,,a little favor for me.
+Dialogue: 0,0:05:39.17,0:05:42.55,Default,,0,0,0,,Oh! Okay. What?
+Dialogue: 0,0:05:42.59,0:05:44.18,Default,,0,0,0,,I don't know!
+Dialogue: 0,0:05:44.22,0:05:46.51,Default,,0,0,0,,I haven't thought of it yet.
+Dialogue: 0,0:05:47.51,0:05:49.39,Default,,0,0,0,,You just toddle on back
+Dialogue: 0,0:05:49.43,0:05:52.06,Default,,0,0,0,,to your mundane,
+Dialogue: 0,0:05:52.10,0:05:55.90,Default,,0,0,0,,and when I need you,
+Dialogue: 0,0:05:55.94,0:05:57.78,Default,,0,0,0,,- Good. Great!
+Dialogue: 0,0:05:57.82,0:05:59.53,Default,,0,0,0,,I'll be in touch.
+Dialogue: 0,0:05:59.57,0:06:02.62,Default,,0,0,0,,[Joker cackling]
+Dialogue: 0,0:06:11.96,0:06:14.63,Default,,0,0,0,,(Gordon)
+Dialogue: 0,0:06:14.67,0:06:17.30,Default,,0,0,0,,If I had the authority
+Dialogue: 0,0:06:17.34,0:06:19.80,Default,,0,0,0,,Come on, commissioner,
+Dialogue: 0,0:06:19.84,0:06:21.63,Default,,0,0,0,,and you get your picture
+Dialogue: 0,0:06:21.67,0:06:23.01,Default,,0,0,0,,It's a good deal.
+Dialogue: 0,0:06:28.60,0:06:30.02,Default,,0,0,0,,"Testimonial in honor
+Dialogue: 0,0:06:30.06,0:06:32.39,Default,,0,0,0,,'"of police commissioner
+Dialogue: 0,0:06:32.43,0:06:36.14,Default,,0,0,0,,Tuesday night,
+Dialogue: 0,0:06:36.19,0:06:38.07,Default,,0,0,0,,Blasted waste of time.
+Dialogue: 0,0:06:38.11,0:06:40.24,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:06:40.28,0:06:43.53,Default,,0,0,0,,Huh! If anyone should be getting
+Dialogue: 0,0:06:43.57,0:06:45.03,Default,,0,0,0,,I'm just the night shift.
+Dialogue: 0,0:06:45.07,0:06:47.66,Default,,0,0,0,,You deal with this mess
+Dialogue: 0,0:06:47.70,0:06:49.99,Default,,0,0,0,,That's what those people
+Dialogue: 0,0:06:50.04,0:06:51.83,Default,,0,0,0,,Okay, okay. What the heck!
+Dialogue: 0,0:06:51.87,0:06:55.08,Default,,0,0,0,,It's a fancy club, good food...
+Dialogue: 0,0:06:55.12,0:06:57.66,Default,,0,0,0,,You don't know where
+Dialogue: 0,0:06:57.71,0:06:59.59,Default,,0,0,0,,[wind whooshing]
+Dialogue: 0,0:06:59.63,0:07:02.05,Default,,0,0,0,,Huh, I hate it
+Dialogue: 0,0:07:02.09,0:07:04.18,Default,,0,0,0,,[telephone ringing]
+Dialogue: 0,0:07:05.93,0:07:08.27,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:07:08.30,0:07:11.26,Default,,0,0,0,,I arranged another early parole
+Dialogue: 0,0:07:11.31,0:07:14.81,Default,,0,0,0,,as soon as I heard about
+Dialogue: 0,0:07:14.85,0:07:16.56,Default,,0,0,0,,Phoo!
+Dialogue: 0,0:07:16.60,0:07:19.06,Default,,0,0,0,,It is to laugh, huh, Mr. J?
+Dialogue: 0,0:07:22.61,0:07:24.32,Default,,0,0,0,,I asked you, Harley
+Dialogue: 0,0:07:24.36,0:07:26.57,Default,,0,0,0,,who's given
+Dialogue: 0,0:07:26.61,0:07:30.07,Default,,0,0,0,,to the Gotham police force
+Dialogue: 0,0:07:30.12,0:07:31.79,Default,,0,0,0,,No one, Mr. J.
+Dialogue: 0,0:07:31.83,0:07:33.42,Default,,0,0,0,,I deserve...
+Dialogue: 0,0:07:33.45,0:07:35.49,Default,,0,0,0,,Nay, demand the right
+Dialogue: 0,0:07:35.54,0:07:38.88,Default,,0,0,0,,to honor our dear
+Dialogue: 0,0:07:38.92,0:07:40.63,Default,,0,0,0,,Hear! Hear!
+Dialogue: 0,0:07:40.67,0:07:43.76,Default,,0,0,0,,[whistling]
+Dialogue: 0,0:07:46.34,0:07:49.43,Default,,0,0,0,,[applauding]
+Dialogue: 0,0:07:50.80,0:07:53.84,Default,,0,0,0,,[Harley whistles]
+Dialogue: 0,0:07:54.60,0:07:56.19,Default,,0,0,0,,[applauding]
+Dialogue: 0,0:07:58.02,0:07:58.98,Default,,0,0,0,,Huh?
+Dialogue: 0,0:07:59.02,0:08:01.11,Default,,0,0,0,,[applauding]
+Dialogue: 0,0:08:03.11,0:08:04.40,Default,,0,0,0,,Huh!
+Dialogue: 0,0:08:04.44,0:08:06.69,Default,,0,0,0,,[paper rustling]
+Dialogue: 0,0:08:06.74,0:08:09.29,Default,,0,0,0,,Gonna call in
+Dialogue: 0,0:08:09.32,0:08:10.65,Default,,0,0,0,,No, no.
+Dialogue: 0,0:08:10.70,0:08:12.54,Default,,0,0,0,,Just an old friend
+Dialogue: 0,0:08:12.58,0:08:15.42,Default,,0,0,0,,who's dying to do me a favor.
+Dialogue: 0,0:08:15.45,0:08:18.49,Default,,0,0,0,,[Joker laughing]
+Dialogue: 0,0:08:22.67,0:08:25.30,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:08:28.88,0:08:31.09,Default,,0,0,0,,Ooh! Good one, Kenny.
+Dialogue: 0,0:08:31.14,0:08:32.64,Default,,0,0,0,,Go out for a long bomb.
+Dialogue: 0,0:08:33.81,0:08:36.06,Default,,0,0,0,,[telephone ringing]
+Dialogue: 0,0:08:36.68,0:08:38.14,Default,,0,0,0,,I got it.
+Dialogue: 0,0:08:40.56,0:08:41.81,Default,,0,0,0,,Hello?
+Dialogue: 0,0:08:41.86,0:08:44.53,Default,,0,0,0,,(Joker on phone)
+Dialogue: 0,0:08:44.57,0:08:47.45,Default,,0,0,0,,Wrong number, pal.
+Dialogue: 0,0:08:47.49,0:08:50.66,Default,,0,0,0,,'Oh, no, no.
+Dialogue: 0,0:08:50.70,0:08:52.66,Default,,0,0,0,,'Charles Michael Collins . '
+Dialogue: 0,0:08:52.70,0:08:54.37,Default,,0,0,0,,'Oh, I don't know
+Dialogue: 0,0:08:54.41,0:08:57.25,Default,,0,0,0,,'your name to "Don Wallace"
+Dialogue: 0,0:08:57.29,0:09:01.21,Default,,0,0,0,,to "12 Marigold lane,
+Dialogue: 0,0:09:01.25,0:09:03.59,Default,,0,0,0,,One might think
+Dialogue: 0,0:09:03.63,0:09:06.26,Default,,0,0,0,,on our little deal.
+Dialogue: 0,0:09:06.30,0:09:08.01,Default,,0,0,0,,Leave the sideburns.
+Dialogue: 0,0:09:08.05,0:09:10.43,Default,,0,0,0,,Ho-how did you find me?
+Dialogue: 0,0:09:10.47,0:09:13.18,Default,,0,0,0,,Oh, I never lost you, Chaz.
+Dialogue: 0,0:09:13.22,0:09:16.01,Default,,0,0,0,,You've become my hobby!
+Dialogue: 0,0:09:16.06,0:09:19.15,Default,,0,0,0,,[cackling]
+Dialogue: 0,0:09:20.14,0:09:22.10,Default,,0,0,0,,Now, listen up, Charlie Brown
+Dialogue: 0,0:09:22.15,0:09:25.20,Default,,0,0,0,,you're booked
+Dialogue: 0,0:09:25.23,0:09:28.11,Default,,0,0,0,,Tell the family
+Dialogue: 0,0:09:28.15,0:09:31.78,Default,,0,0,0,,Oh, and let's keep this
+Dialogue: 0,0:09:32.74,0:09:34.37,Default,,0,0,0,,'Bad things happen'
+Dialogue: 0,0:09:34.41,0:09:36.12,Default,,0,0,0,,'to people who gossip. '
+Dialogue: 0,0:09:36.16,0:09:38.75,Default,,0,0,0,,{\i1}'Capisce, {\i0} Carlo?'
+Dialogue: 0,0:09:40.25,0:09:42.88,Default,,0,0,0,,- Yeah.
+Dialogue: 0,0:09:42.92,0:09:46.01,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:09:50.38,0:09:53.47,Default,,0,0,0,,[plane engine revving]
+Dialogue: 0,0:09:55.89,0:09:59.56,Default,,0,0,0,,(woman on speaker)
+Dialogue: 0,0:10:01.39,0:10:04.52,Default,,0,0,0,,{\i1}[thinking]{\i0}
+Dialogue: 0,0:10:11.24,0:10:14.91,Default,,0,0,0,,{\i1}If only I had some way to, {\i0}
+Dialogue: 0,0:10:20.91,0:10:24.00,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:10:33.67,0:10:35.17,Default,,0,0,0,,Hi!
+Dialogue: 0,0:10:36.09,0:10:38.68,Default,,0,0,0,,The car's this way, Charlie.
+Dialogue: 0,0:10:44.19,0:10:46.40,Default,,0,0,0,,Jumpin' Jiminy Christmas!
+Dialogue: 0,0:10:46.44,0:10:50.32,Default,,0,0,0,,Charlie Collins.
+Dialogue: 0,0:10:50.36,0:10:53.57,Default,,0,0,0,,How are you, man?
+Dialogue: 0,0:10:53.61,0:10:56.82,Default,,0,0,0,,Lost a little weight.
+Dialogue: 0,0:10:56.86,0:10:59.86,Default,,0,0,0,,[cackling]
+Dialogue: 0,0:10:59.91,0:11:03.37,Default,,0,0,0,,Charlie, Charlie, Charlie.
+Dialogue: 0,0:11:03.41,0:11:05.16,Default,,0,0,0,,So, ready to do me
+Dialogue: 0,0:11:05.21,0:11:07.59,Default,,0,0,0,,that little favor?
+Dialogue: 0,0:11:07.63,0:11:10.51,Default,,0,0,0,,Please... don't make me
+Dialogue: 0,0:11:10.55,0:11:13.60,Default,,0,0,0,,Not to worry, Chuckers.
+Dialogue: 0,0:11:13.63,0:11:15.55,Default,,0,0,0,,As soon as you've done my favor
+Dialogue: 0,0:11:15.59,0:11:17.97,Default,,0,0,0,,{\i1}I'll send you right back home. {\i0}
+Dialogue: 0,0:11:18.01,0:11:19.97,Default,,0,0,0,,{\i1}I promise. {\i0}
+Dialogue: 0,0:11:22.60,0:11:24.56,Default,,0,0,0,,Okay, Chaz.
+Dialogue: 0,0:11:24.60,0:11:27.52,Default,,0,0,0,,When Harley knocks
+Dialogue: 0,0:11:27.56,0:11:29.35,Default,,0,0,0,,you open it.
+Dialogue: 0,0:11:29.40,0:11:31.90,Default,,0,0,0,,- And?
+Dialogue: 0,0:11:31.94,0:11:33.90,Default,,0,0,0,,Wait. That's the favor?
+Dialogue: 0,0:11:33.94,0:11:36.23,Default,,0,0,0,,You called me here
+Dialogue: 0,0:11:36.28,0:11:39.16,Default,,0,0,0,,Well, look at the size
+Dialogue: 0,0:11:39.20,0:11:42.45,Default,,0,0,0,,She can't open the door
+Dialogue: 0,0:11:42.49,0:11:43.74,Default,,0,0,0,,Think!
+Dialogue: 0,0:11:45.79,0:11:47.50,Default,,0,0,0,,He's nuts!
+Dialogue: 0,0:11:47.54,0:11:50.63,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:11:54.96,0:11:56.42,Default,,0,0,0,,chomp
+Dialogue: 0,0:11:59.01,0:12:00.09,Default,,0,0,0,,Not bad.
+Dialogue: 0,0:12:00.14,0:12:01.64,Default,,0,0,0,,[burps]
+Dialogue: 0,0:12:01.68,0:12:02.93,Default,,0,0,0,,slurps
+Dialogue: 0,0:12:04.31,0:12:05.98,Default,,0,0,0,,Congratulations, Jim.
+Dialogue: 0,0:12:06.02,0:12:07.94,Default,,0,0,0,,I'm sorry I won't be able
+Dialogue: 0,0:12:07.98,0:12:10.69,Default,,0,0,0,,Hmph!
+Dialogue: 0,0:12:10.77,0:12:12.81,Default,,0,0,0,,Anyway I could sneak out
+Dialogue: 0,0:12:19.49,0:12:22.54,Default,,0,0,0,,{\i1}[thinking]{\i0}
+Dialogue: 0,0:12:22.58,0:12:25.67,Default,,0,0,0,,[indistinct chattering]
+Dialogue: 0,0:12:28.04,0:12:31.13,Default,,0,0,0,,{\i1}If there were just some way{\i0}
+Dialogue: 0,0:12:33.79,0:12:34.83,Default,,0,0,0,,[door opens]
+Dialogue: 0,0:12:34.88,0:12:36.34,Default,,0,0,0,,[switch clicks]
+Dialogue: 0,0:12:44.47,0:12:45.60,Default,,0,0,0,,Ohh.
+Dialogue: 0,0:12:45.64,0:12:47.10,Default,,0,0,0,,No way.
+Dialogue: 0,0:12:47.14,0:12:48.27,Default,,0,0,0,,It'd never work.
+Dialogue: 0,0:12:48.31,0:12:49.73,Default,,0,0,0,,Not in a million...
+Dialogue: 0,0:12:49.77,0:12:51.40,Default,,0,0,0,,Well, maybe.
+Dialogue: 0,0:12:53.19,0:12:56.24,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:12:59.90,0:13:01.90,Default,,0,0,0,,Not staying for dinner, sir?
+Dialogue: 0,0:13:01.95,0:13:04.08,Default,,0,0,0,,Not with the Joker on the loose.
+Dialogue: 0,0:13:04.12,0:13:07.87,Default,,0,0,0,,Sir, I believe
+Dialogue: 0,0:13:07.91,0:13:09.16,Default,,0,0,0,,Huh?
+Dialogue: 0,0:13:12.58,0:13:15.08,Default,,0,0,0,,(Gordon)
+Dialogue: 0,0:13:15.13,0:13:16.72,Default,,0,0,0,,turned out to rub elbows
+Dialogue: 0,0:13:16.76,0:13:19.47,Default,,0,0,0,,with this tired old beat cop.
+Dialogue: 0,0:13:19.51,0:13:21.01,Default,,0,0,0,,[chomping]
+Dialogue: 0,0:13:22.97,0:13:24.72,Default,,0,0,0,,You eating that roll, Montoya?
+Dialogue: 0,0:13:24.76,0:13:27.14,Default,,0,0,0,,I'm really very touched.
+Dialogue: 0,0:13:27.18,0:13:28.97,Default,,0,0,0,,knock knock knock
+Dialogue: 0,0:13:31.39,0:13:32.60,Default,,0,0,0,,'And I'll conclude by saying... '
+Dialogue: 0,0:13:32.65,0:13:33.65,Default,,0,0,0,,[blows whistle]
+Dialogue: 0,0:13:33.69,0:13:35.23,Default,,0,0,0,,Don't stop now, Jimmy
+Dialogue: 0,0:13:35.27,0:13:37.36,Default,,0,0,0,,the party's just startin'!
+Dialogue: 0,0:13:37.40,0:13:40.49,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:13:42.24,0:13:45.99,Default,,0,0,0,,Mmm, baby doll.
+Dialogue: 0,0:13:49.87,0:13:53.17,Default,,0,0,0,,Hey, sugar
+Dialogue: 0,0:13:53.21,0:13:56.01,Default,,0,0,0,,You have the right
+Dialogue: 0,0:13:56.04,0:13:58.46,Default,,0,0,0,,Ow! Ow!
+Dialogue: 0,0:13:58.92,0:14:00.42,Default,,0,0,0,,Jerk.
+Dialogue: 0,0:14:03.64,0:14:06.18,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:14:08.31,0:14:09.60,Default,,0,0,0,,Ohh.
+Dialogue: 0,0:14:10.39,0:14:13.48,Default,,0,0,0,,[Charlie grunting]
+Dialogue: 0,0:14:14.35,0:14:17.44,Default,,0,0,0,,[indistinct chatter]
+Dialogue: 0,0:14:21.78,0:14:22.95,Default,,0,0,0,,[clears throat]
+Dialogue: 0,0:14:22.99,0:14:24.53,Default,,0,0,0,,Ahem!
+Dialogue: 0,0:14:24.57,0:14:27.62,Default,,0,0,0,,Here's to Gotham's
+Dialogue: 0,0:14:27.66,0:14:31.54,Default,,0,0,0,,You lock up the weirdoes,
+Dialogue: 0,0:14:31.58,0:14:34.88,Default,,0,0,0,,You're a hero
+Dialogue: 0,0:14:34.92,0:14:36.84,Default,,0,0,0,,But this time, baby
+Dialogue: 0,0:14:36.88,0:14:39.01,Default,,0,0,0,,the joke's on you.
+Dialogue: 0,0:14:39.05,0:14:42.09,Default,,0,0,0,,[blows whistles]
+Dialogue: 0,0:14:42.84,0:14:44.05,Default,,0,0,0,,[hissing]
+Dialogue: 0,0:14:44.09,0:14:47.05,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:14:47.09,0:14:48.84,Default,,0,0,0,,[gas hissing]
+Dialogue: 0,0:14:48.89,0:14:51.14,Default,,0,0,0,,[coughs]
+Dialogue: 0,0:15:00.61,0:15:02.03,Default,,0,0,0,,[horn blows]
+Dialogue: 0,0:15:02.07,0:15:03.20,Default,,0,0,0,,Yes!
+Dialogue: 0,0:15:03.24,0:15:05.33,Default,,0,0,0,,Another stunning Joker entrance
+Dialogue: 0,0:15:05.36,0:15:07.61,Default,,0,0,0,,leaves the crowd speechless!
+Dialogue: 0,0:15:07.66,0:15:09.91,Default,,0,0,0,,Let's hear it for him, folks.
+Dialogue: 0,0:15:09.95,0:15:12.75,Default,,0,0,0,,[cheering]
+Dialogue: 0,0:15:13.66,0:15:15.87,Default,,0,0,0,,Whoo! Whoo! Whoo! Whoo! Whoo!
+Dialogue: 0,0:15:15.92,0:15:18.46,Default,,0,0,0,,Gee, tough audience.
+Dialogue: 0,0:15:21.80,0:15:23.09,Default,,0,0,0,,Commissioner...
+Dialogue: 0,0:15:23.13,0:15:24.67,Default,,0,0,0,,...I'm here to present you
+Dialogue: 0,0:15:24.72,0:15:26.89,Default,,0,0,0,,with a small token of affection
+Dialogue: 0,0:15:26.93,0:15:31.02,Default,,0,0,0,,from me and all the guys
+Dialogue: 0,0:15:33.22,0:15:36.31,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:15:38.73,0:15:40.73,Default,,0,0,0,,Wear it in good health
+Dialogue: 0,0:15:40.77,0:15:42.98,Default,,0,0,0,,all remaining 59 seconds of it.
+Dialogue: 0,0:15:43.03,0:15:44.37,Default,,0,0,0,,Toodles!
+Dialogue: 0,0:15:44.40,0:15:45.74,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:15:49.62,0:15:52.37,Default,,0,0,0,,Wait! You promised
+Dialogue: 0,0:15:52.41,0:15:54.79,Default,,0,0,0,,I never said alive.
+Dialogue: 0,0:15:56.12,0:15:58.54,Default,,0,0,0,,You dirty, evil...
+Dialogue: 0,0:15:58.58,0:15:59.92,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:15:59.96,0:16:03.42,Default,,0,0,0,,{\i1}Sayonara, {\i0} sucker.
+Dialogue: 0,0:16:03.46,0:16:06.50,Default,,0,0,0,,[Joker cackling]
+Dialogue: 0,0:16:14.60,0:16:17.35,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:16:23.44,0:16:25.15,Default,,0,0,0,,swoosh
+Dialogue: 0,0:16:25.19,0:16:26.32,Default,,0,0,0,,Batman!
+Dialogue: 0,0:16:26.36,0:16:27.86,Default,,0,0,0,,The commissioner's medal...
+Dialogue: 0,0:16:27.90,0:16:29.07,Default,,0,0,0,,...it's a bomb!
+Dialogue: 0,0:16:29.11,0:16:32.16,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:16:40.00,0:16:41.42,Default,,0,0,0,,Guess, I'll need a new hobby
+Dialogue: 0,0:16:41.46,0:16:42.96,Default,,0,0,0,,now that old Charlie is...
+Dialogue: 0,0:16:43.00,0:16:44.08,Default,,0,0,0,,pffft
+Dialogue: 0,0:16:44.13,0:16:45.47,Default,,0,0,0,,Macrame's nice.
+Dialogue: 0,0:16:45.51,0:16:48.35,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:16:49.30,0:16:51.05,Default,,0,0,0,,That came from outside!
+Dialogue: 0,0:16:51.09,0:16:52.84,Default,,0,0,0,,Rocco, Henshaw!
+Dialogue: 0,0:16:52.89,0:16:54.81,Default,,0,0,0,,'I smell a bat!'
+Dialogue: 0,0:16:54.85,0:16:56.56,Default,,0,0,0,,Quick! To the van!
+Dialogue: 0,0:16:57.64,0:16:59.56,Default,,0,0,0,,Uh, Mr. J.
+Dialogue: 0,0:17:02.10,0:17:05.19,Default,,0,0,0,,Okay, we'll tough it out here.
+Dialogue: 0,0:17:05.23,0:17:07.61,Default,,0,0,0,,[hissing]
+Dialogue: 0,0:17:07.65,0:17:09.57,Default,,0,0,0,,He called you his hobby?
+Dialogue: 0,0:17:09.61,0:17:13.16,Default,,0,0,0,,Yeah, for two years he
+Dialogue: 0,0:17:13.20,0:17:15.79,Default,,0,0,0,,Watched and laughed,
+Dialogue: 0,0:17:15.83,0:17:18.46,Default,,0,0,0,,I had no choice, Batman.
+Dialogue: 0,0:17:18.50,0:17:20.67,Default,,0,0,0,,[indistinct murmuring]
+Dialogue: 0,0:17:20.71,0:17:22.50,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:17:24.63,0:17:27.80,Default,,0,0,0,,The gas is wearing off.
+Dialogue: 0,0:17:29.22,0:17:32.31,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:17:33.43,0:17:36.52,Default,,0,0,0,,[whooshing]
+Dialogue: 0,0:17:37.85,0:17:39.18,Default,,0,0,0,,swoosh
+Dialogue: 0,0:17:42.02,0:17:43.19,Default,,0,0,0,,Ah!
+Dialogue: 0,0:17:43.23,0:17:45.48,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:17:45.52,0:17:47.48,Default,,0,0,0,,Ahh!
+Dialogue: 0,0:17:49.61,0:17:52.28,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:52.86,0:17:55.95,Default,,0,0,0,,[clattering]
+Dialogue: 0,0:17:56.95,0:18:00.00,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:18:01.08,0:18:02.67,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:18:05.59,0:18:08.84,Default,,0,0,0,,I know... you're thinking,
+Dialogue: 0,0:18:08.88,0:18:11.22,Default,,0,0,0,,"A pure, innocent
+Dialogue: 0,0:18:11.26,0:18:14.35,Default,,0,0,0,,led astray by bad companions. "
+Dialogue: 0,0:18:17.43,0:18:19.31,Default,,0,0,0,,Right. Tell me another.
+Dialogue: 0,0:18:19.35,0:18:20.73,Default,,0,0,0,,[clanking]
+Dialogue: 0,0:18:20.77,0:18:22.06,Default,,0,0,0,,[clatters]
+Dialogue: 0,0:18:24.23,0:18:28.23,Default,,0,0,0,,Oi! Beauty school's starting
+Dialogue: 0,0:18:29.65,0:18:31.69,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:18:31.74,0:18:33.99,Default,,0,0,0,,[Joker cackling]
+Dialogue: 0,0:18:42.79,0:18:45.29,Default,,0,0,0,,whoosh
+Dialogue: 0,0:18:45.33,0:18:47.37,Default,,0,0,0,,[Joker cackling]
+Dialogue: 0,0:18:49.00,0:18:52.13,Default,,0,0,0,,Ingenious the way they've
+Dialogue: 0,0:18:52.17,0:18:54.21,Default,,0,0,0,,'Completely accurate'
+Dialogue: 0,0:18:54.26,0:18:57.43,Default,,0,0,0,,'right down
+Dialogue: 0,0:19:00.93,0:19:02.43,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:19:03.98,0:19:07.98,Default,,0,0,0,,The drop-away floor's
+Dialogue: 0,0:19:11.90,0:19:13.23,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:13.28,0:19:15.16,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:19:16.61,0:19:17.65,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:19:17.70,0:19:19.91,Default,,0,0,0,,[whimpering]
+Dialogue: 0,0:19:19.95,0:19:21.12,Default,,0,0,0,,Catch!
+Dialogue: 0,0:19:21.16,0:19:24.04,Default,,0,0,0,,[Joker cackling]
+Dialogue: 0,0:19:25.62,0:19:28.71,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:19:38.59,0:19:39.97,Default,,0,0,0,,Hold it!
+Dialogue: 0,0:19:40.01,0:19:42.97,Default,,0,0,0,,Oh, come on!
+Dialogue: 0,0:19:43.02,0:19:44.86,Default,,0,0,0,,I said hold it!
+Dialogue: 0,0:19:45.98,0:19:47.11,Default,,0,0,0,,Ow!
+Dialogue: 0,0:19:48.19,0:19:49.82,Default,,0,0,0,,[clanking]
+Dialogue: 0,0:19:50.77,0:19:53.31,Default,,0,0,0,,You miserable little nobody!
+Dialogue: 0,0:19:53.36,0:19:54.61,Default,,0,0,0,,If I get caught
+Dialogue: 0,0:19:54.65,0:19:57.44,Default,,0,0,0,,your wife and son are history!
+Dialogue: 0,0:19:57.49,0:20:00.33,Default,,0,0,0,,You're not getting caught.
+Dialogue: 0,0:20:00.37,0:20:02.87,Default,,0,0,0,,I found this blown
+Dialogue: 0,0:20:02.91,0:20:05.62,Default,,0,0,0,,'This is how it ends, Joker.
+Dialogue: 0,0:20:05.66,0:20:08.50,Default,,0,0,0,,No grand fight to the finish
+Dialogue: 0,0:20:08.54,0:20:10.71,Default,,0,0,0,,Tomorrow,
+Dialogue: 0,0:20:10.75,0:20:13.84,Default,,0,0,0,,is that "The great Joker was
+Dialogue: 0,0:20:13.88,0:20:16.47,Default,,0,0,0,,alongside a miserable,
+Dialogue: 0,0:20:16.51,0:20:19.47,Default,,0,0,0,,Heh, kind of funny.
+Dialogue: 0,0:20:19.51,0:20:22.30,Default,,0,0,0,,See, I can destroy
+Dialogue: 0,0:20:22.35,0:20:25.69,Default,,0,0,0,,And that's really the only dream
+Dialogue: 0,0:20:25.73,0:20:28.40,Default,,0,0,0,,Look, Charlie,
+Dialogue: 0,0:20:28.44,0:20:30.07,Default,,0,0,0,,All this running around
+Dialogue: 0,0:20:30.10,0:20:31.73,Default,,0,0,0,,all this excitement with...
+Dialogue: 0,0:20:31.77,0:20:33.36,Default,,0,0,0,,Batman!
+Dialogue: 0,0:20:33.40,0:20:36.03,Default,,0,0,0,,Stop! You-you're crazy!
+Dialogue: 0,0:20:36.07,0:20:38.61,Default,,0,0,0,,I had a good teacher.
+Dialogue: 0,0:20:38.65,0:20:41.11,Default,,0,0,0,,Say goodnight, Gracie.
+Dialogue: 0,0:20:41.16,0:20:43.79,Default,,0,0,0,,No! Batman!
+Dialogue: 0,0:20:43.83,0:20:45.92,Default,,0,0,0,,Batman!
+Dialogue: 0,0:20:47.62,0:20:50.08,Default,,0,0,0,,How long have you been there?
+Dialogue: 0,0:20:50.12,0:20:51.79,Default,,0,0,0,,Long enough.
+Dialogue: 0,0:20:51.83,0:20:53.00,Default,,0,0,0,,Put it down, Charlie.
+Dialogue: 0,0:20:53.04,0:20:55.04,Default,,0,0,0,,You know
+Dialogue: 0,0:20:55.09,0:20:57.26,Default,,0,0,0,,This is the only way
+Dialogue: 0,0:20:57.30,0:20:59.26,Default,,0,0,0,,Alright, you win.
+Dialogue: 0,0:20:59.30,0:21:01.18,Default,,0,0,0,,Here's everything
+Dialogue: 0,0:21:01.22,0:21:02.89,Default,,0,0,0,,Names, addresses.
+Dialogue: 0,0:21:02.93,0:21:04.77,Default,,0,0,0,,[groans]
+Dialogue: 0,0:21:04.81,0:21:06.40,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:21:06.43,0:21:09.35,Default,,0,0,0,,You're no fun anymore, Charlie.
+Dialogue: 0,0:21:09.39,0:21:10.73,Default,,0,0,0,,Hey, Joker...
+Dialogue: 0,0:21:12.40,0:21:14.40,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:21:17.03,0:21:18.07,Default,,0,0,0,,Huh?
+Dialogue: 0,0:21:18.11,0:21:20.57,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:21:21.70,0:21:23.16,Default,,0,0,0,,[whimpers]
+Dialogue: 0,0:21:25.49,0:21:26.83,Default,,0,0,0,,Gotcha.
+Dialogue: 0,0:21:26.87,0:21:28.21,Default,,0,0,0,,[laughs]
+Dialogue: 0,0:21:28.25,0:21:30.46,Default,,0,0,0,,Oh, very funny.
+Dialogue: 0,0:21:30.50,0:21:32.88,Default,,0,0,0,,A million laughs.
+Dialogue: 0,0:21:32.92,0:21:35.05,Default,,0,0,0,,Go home, Mr. Collins.
+Dialogue: 0,0:21:35.09,0:21:38.30,Default,,0,0,0,,Home. I never thought
+Dialogue: 0,0:21:38.34,0:21:40.47,Default,,0,0,0,,{\i1}[Charlie thinking]{\i0}
+Dialogue: 0,0:21:40.51,0:21:42.72,Default,,0,0,0,,{\i1}Right now, anything{\i0}
+Dialogue: 0,0:21:42.76,0:21:44.34,Default,,0,0,0,,{\i1}Even meatloaf. {\i0}
+Dialogue: 0,0:21:47.35,0:21:49.98,Default,,0,0,0,,[theme music]
